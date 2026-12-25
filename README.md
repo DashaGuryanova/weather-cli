@@ -1,3 +1,4 @@
+**Репозиторий** https://github.com/DashaGuryanova/weather-cli.git
 # Weather CLI
 CLI-утилита для чтения, обработки и анализа погодных данных.
 Основана на ЛР 8, вариант **Closure_4** (Метеостанция) 

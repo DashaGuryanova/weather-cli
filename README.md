@@ -128,6 +128,18 @@ python main.py -h
 - Внешние зависимости не требуются — только стандартная библиотека
   (`argparse`, `functools`, `pathlib`, `datetime`).
 
+## Установка
+
+1. Клонируй репозиторий:
+
+   ```bash
+   git clone https://github.com/DashaGuryanova/weather-cli.git
+   cd weather-cli
+
+## Запуск
+    ```bash
+    python main.py -i data/input.txt --mode stats
+
 ## Тесты
 
 Для запуска тестов:

@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE and OS junk
+.vscode/
+.idea/
+.DS_Store
+
+# Generated files (logs, outputs)
+data/app.log
+data/output.txt
+data/output.json
